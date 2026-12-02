@@ -1,0 +1,75 @@
+:root,
+.brand-mark,
+.brand-title,
+.topbar-title,
+.panel-title,
+.markdown-view :is(h1, h2, h3) {
+  font-family: system-ui, sans-serif;
+}
+
+.brand-title { font-weight: 600; }
+.topbar-title { margin: 0; font-size: 24px; font-weight: 600; }
+.panel-title, .fleet-page h2 { font-size: 17px; font-weight: 600; }
+
+.brand-subtitle, .status-label, .topbar .pill, .skills-table th, .stat-label, .viewer-meta,
+.fleet-stats span, .fleet-muted, .fleet-node, .fleet-filters label, .fleet-difference,
+.fleet-revision small, .fleet-missing, .fleet-detail-heading > span, .fleet-chip, .fleet-metadata {
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.page-shell { gap: 16px; }
+.topbar {
+  padding: 0 0 16px;
+  background: transparent;
+  backdrop-filter: none;
+  box-shadow: none;
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  border-radius: 0;
+}
+
+.topbar-actions { flex-shrink: 0; gap: 8px; }
+.topbar .pill { padding: 0; background: transparent; border-radius: 0; }
+
+.fleet-stats {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  padding: 12px 16px;
+  border-block: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+
+.fleet-stats > div {
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.fleet-stats strong { font-size: 24px; font-weight: 600; }
+.fleet-stats, .stat-value { font-variant-numeric: tabular-nums; }
+
+.fleet-coverage { display: flex; flex-direction: column; gap: 16px; }
+.fleet-coverage > p { margin: 0; }
+.fleet-coverage .fleet-section-heading { margin-bottom: 0; }
+.fleet-comparison .fleet-section-heading { margin-bottom: 16px; }
+
+.fleet-notice, .fleet-section-heading, .fleet-node-grid, .fleet-filters, .fleet-filters label,
+.fleet-cell, .fleet-detail-heading, .fleet-variant-header { gap: 8px; }
+.fleet-notice { padding: 12px 16px; font-size: 13px; }
+.fleet-node { padding: 8px; }
+.fleet-difference, .fleet-metadata dt { margin-top: 8px; }
+.fleet-metadata { margin-top: 16px; }
+
+.fleet-revision {
+  padding: 4px 8px;
+  background: color-mix(in srgb, currentColor 4%, transparent);
+}
+
+@media (max-width: 600px) {
+  .topbar { flex-direction: column; gap: 8px; }
+  .fleet-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
