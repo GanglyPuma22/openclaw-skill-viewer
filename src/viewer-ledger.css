@@ -73,3 +73,18 @@
   .topbar { flex-direction: column; gap: 8px; }
   .fleet-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+@media (min-width: 1400px) {
+  .fleet-page:not(:has(> .fleet-error)) {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    align-content: start;
+  }
+  .fleet-page > * { grid-column: 1 / -1; }
+  .fleet-page > .fleet-coverage { padding: 16px; gap: 8px; }
+  .fleet-page > .fleet-coverage:has(.fleet-filters) { grid-column: 1; grid-row: span 3; }
+  .fleet-page > :is(.fleet-notice, .fleet-stats, .fleet-coverage:not(:has(.fleet-filters))) { grid-column: 2; }
+  .fleet-stats { align-items: center; padding-inline: 8px; }
+  .fleet-coverage .fleet-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fleet-node-grid { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
+}
